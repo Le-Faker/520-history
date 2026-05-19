@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>520情人节专属对象领取</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+    }body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ff9eb5, #ffd6df);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.card {
+  width: 90%;
+  max-width: 420px;
+  background: rgba(255,255,255,0.95);
+  border-radius: 28px;
+  padding: 30px 24px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+  animation: fadeIn 1s ease;
+}
+
+h1 {
+  font-size: 28px;
+  color: #ff4f7a;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: 2px solid #ffc1cf;
+  outline: none;
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff4f7a, #ff7f9d);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+.result {
+  display: none;
+  margin-top: 25px;
+  animation: showUp 0.8s ease;
+}
+
+.result img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.result p {
+  margin-top: 15px;
+  color: #ff4f7a;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+  display: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes showUp {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>520情人节领取专属对象链接</h1><div class="subtitle">
+  输入专属密码后，生成你的第五人格限定形象 ✨<br>
+  幻灯师 × 默剧演员 · 双人拥抱版
+</div>
+
+<input type="password" id="codeInput" placeholder="请输入密码" maxlength="3" />
+
+<button onclick="generateLove()">立即生成</button>
+
+<div class="error" id="errorText">
+  密码错误，请输入520
+</div>
+
+<div class="result" id="resultBox">
+  <!-- 把下面的 image.jpg 替换成你的图片文件名 -->
+  <img src="image.jpg" alt="第五人格双人形象" />
+  <p>
+    已成功领取：<br>
+    幻灯师 × 默剧演员 · 情人节限定拥抱形象 💖
+  </p>
+</div>
+
+  </div>  <script>
+    function generateLove() {
+      const value = document.getElementById('codeInput').value;
+      const resultBox = document.getElementById('resultBox');
+      const errorText = document.getElementById('errorText');
+
+      if (value === '520') {
+        resultBox.style.display = 'block';
+        errorText.style.display = 'none';
+      } else {
+        resultBox.style.display = 'none';
+        errorText.style.display = 'block';
+      }
+    }
+  </script></body>
+</html>
